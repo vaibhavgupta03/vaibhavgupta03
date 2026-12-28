@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" fill="none">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1200" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#083344"/>
+      <stop offset="30%" stop-color="#172554"/>
+      <stop offset="65%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#060B18"/>
+    </linearGradient>
+    <linearGradient id="fline" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="90" rx="12" fill="url(#fbg)"/>
+  <path d="M 0 28 C 180 6, 360 52, 560 26 C 760 2, 980 48, 1200 22" stroke="url(#fline)" stroke-width="1.8" fill="none"/>
+  <path d="M 0 42 Q 300 18, 600 42 T 1200 36 V 90 H 0 Z" fill="#06B6D4" fill-opacity="0.06"/>
+  <text x="600" y="58" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" letter-spacing="0.4">Verilog  •  VHDL  •  FPGA  •  Computer Architecture  •  DFT / FFT / SDFT / oSDFT</text>
+  <rect x="1" y="1" width="1198" height="88" rx="11" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="1.2"/>
+</svg>
